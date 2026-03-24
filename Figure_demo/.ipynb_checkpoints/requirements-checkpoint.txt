@@ -1,0 +1,10 @@
+matplotlib==3.8.2
+networkx==2.8.8
+numpy==1.26.3
+pandas==2.2.2
+scipy==1.14.1
+seaborn==0.13.2
+pyconcorde==0.1.0
+tsplib95==0.7.1
+torch==2.1.2+cu121
+torchvision==0.16.2+cu121
